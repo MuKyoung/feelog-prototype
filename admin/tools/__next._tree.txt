@@ -1,6 +1,6 @@
-:HL["/feelog-prototype/_next/static/chunks/3f5kvwdgfgp4y.css","style"]
+:HL["/feelog-prototype/_next/static/chunks/0_c7j8nhgc7xf.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"tools","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"admin","h":96,"c":"$Q2"}]]
-0:{"b":"9dm8ljt7qOIUBTXD2b6hX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1y3mrWZ7cshLN33NH6z2Z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

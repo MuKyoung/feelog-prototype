@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/feelog-prototype/_next/static/chunks/3sm75mvknocc7.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/feelog-prototype/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+b:"/feelog-prototype/_next/static/chunks/3cc_t8v3dv2ev.js"
+c:"/feelog-prototype/_next/static/chunks/1men9c2_b35-5.js"
+d:"/feelog-prototype/_next/static/chunks/3b9kssbovuth-.js"
+e:"/feelog-prototype/_next/static/chunks/03704al6vxn7r.js"
+f:"/feelog-prototype/_next/static/chunks/2o0iffgrtcgiq.js"
+10:I[90244,["$2","$b","$c","$d","$e","$f"],"CustomerView"]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+1a:I[68027,["$2"],"default",1]
+:HL["/feelog-prototype/_next/static/chunks/0_c7j8nhgc7xf.css","style"]
+:HC["/",""]
+8:X
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{}],[["$","script","script-0",{"src":"/feelog-prototype/_next/static/chunks/3cc_t8v3dv2ev.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/feelog-prototype/_next/static/chunks/1men9c2_b35-5.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/feelog-prototype/_next/static/chunks/3b9kssbovuth-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/feelog-prototype/_next/static/chunks/03704al6vxn7r.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/feelog-prototype/_next/static/chunks/2o0iffgrtcgiq.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"ondam-gajwa","s":["map","me"]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":null},"c":"$Qa"}]]
+7:[["children",{"s":"s","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","s","ondam-gajwa",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/feelog-prototype/_next/static/chunks/0_c7j8nhgc7xf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/feelog-prototype/_next/static/chunks/3sm75mvknocc7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"min-h-dvh antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center px-6 text-center","children":[["$","p",null,{"className":"tnum text-5xl font-extrabold text-forest","children":"404"}],["$","h1",null,{"className":"mt-3 text-xl font-bold","children":"없는 페이지예요"}],["$","p",null,{"className":"mt-1.5 text-mute","children":"주소가 바뀌었거나 프로토타입에 없는 화면이에요."}],["$","div",null,{"className":"mt-8 grid w-full gap-2.5","children":[["$","$L6",null,{"href":"/","className":"inline-flex min-h-12 items-center justify-center rounded-2xl bg-forest px-5 font-semibold text-cream","children":"처음 화면으로"}],["$","$L6",null,{"href":"/admin","className":"inline-flex min-h-12 items-center justify-center rounded-2xl border border-line bg-white px-5 font-semibold","children":"점주 콘솔"}],["$","$L6",null,{"href":"/s","className":"inline-flex min-h-12 items-center justify-center rounded-2xl border border-line bg-white px-5 font-semibold","children":"고객 화면 (동네 가게)"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/feelog-prototype/_next/static/chunks/0_c7j8nhgc7xf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"1y3mrWZ7cshLN33NH6z2Z"}
+8:C
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1F3D2B"}]]
+13:null
+19:[["$","title","0",{"children":"온담식당 — 필로그 (프로토타입)"}],["$","meta","1",{"name":"description","content":"포스·재고·쿠폰·게시물이 하나의 재고 데이터로 이어지는 소상공인 매장 운영 앱 프로토타입"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]
