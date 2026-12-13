@@ -1,4 +1,4 @@
 :HL["/feelog-prototype/_next/static/chunks/3m_1s2zco2rdn.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"1lrKm21nZWMKz1mlA5rRT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"I99U8apdr7wJlCHnUqJHE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
